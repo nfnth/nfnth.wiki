@@ -49,3 +49,12 @@ Create lists,
 
 [!CALC](ledger/payment?)
 
+## Email Templates
+
+### Welcome
+
+### Receipt
+
+### Transfer
+
+### Reset
